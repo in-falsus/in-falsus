@@ -19,3 +19,4 @@ WIPPPP WIP WIP WIP
 </p>
 
 
+ㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤ  ㅤㅤㅤㅤㅤㅤㅤmy strawpage has major infalsus spoilers, u have been warned
