@@ -19,7 +19,6 @@ WIPPPP WIP WIP WIP
 </p>
 
 
-ㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤ  ㅤㅤㅤㅤㅤㅤㅤmy strawpage has major infalsus spoilers, u have been warned
-ㅤㅤㅤ $\textsf{\color{#49515c}my strawpage has major infalsus spoilers, u have been warned}\$
+ㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤ  ㅤㅤㅤㅤㅤㅤㅤ$\textsf{\color{#49515c}my strawpage has major infalsus spoilers, u have been warned}\$
 
 
