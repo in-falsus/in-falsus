@@ -2,7 +2,7 @@ WIPPPP WIP WIP WIP
 
 
 <p align="center">
-<img alt="hi (1)" src="https://github.com/user-attachments/assets/e4aecf73-9b06-4d70-ae9a-cd6e16875366" />
+<img alt="hi (1) (1)" src="https://github.com/user-attachments/assets/09316d3c-f4c9-412a-8e75-d7672ebd0e31" />
 
 
 ㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤ  ㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤ [𝘢𝘵𝘢𝘣𝘰𝘰𝘬](https://chunithm.atabook.org)ㅤㅤ(๑>؂•̀๑)ㅤㅤ[𝘴𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦](https://tokonagi.straw.page)
