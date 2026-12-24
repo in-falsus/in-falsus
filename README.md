@@ -12,6 +12,6 @@
   </a>
 </p>
 
-$\textsf{\color{#49515c}my strawpage has major infalsus spoilers, u have been warned}\$
+$\textsf{\color{#49515c}hi}\$
 
 
